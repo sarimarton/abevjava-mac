@@ -1,5 +1,7 @@
 # Abevjava (ÁNYK) macOS-en
 
+> **2026-os frissítés:** a lenti Wine-os módszer már nem működik. A `wine-crossover` csomagot 2026. április 16-án törölték a gcenx tapből, a Homebrew pedig 2026. szeptember 1-jén letiltotta a saját Wine-csomagjait. A friss ÁNYK (3.50.0) viszont natívan, Wine és Rosetta nélkül fut Apple Siliconon is, Oracle Java 8-cal, beküldéssel együtt. Leírás és indító app: [anyk-native-macos](anyk-native-macos/README.md).
+
 ## Ezzel működni fog az abevjava a Maceden a beküldés funkcióval együtt, függetlenül attól, hogy az OS Catalina, Big Sur, Monterey vagy akármelyik későbbi verzió, és hogy a processzor Intel vagy Apple Silicon.
 
 Ha vállalkozó vagy, kell neked az abevjava. Ha maced van, nem olyan egyszerű a téma.
